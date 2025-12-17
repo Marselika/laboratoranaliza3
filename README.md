@@ -4,6 +4,7 @@
 **Perioada:** Anul 2024 (Ianuarie - Decembrie)  
 **Regiune:** Italia  
 **Data raportului:** Decembrie 2024
+##### Student: Iatco Marcel
 
 ## 1. Introducere
 
